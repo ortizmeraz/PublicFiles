@@ -4,7 +4,7 @@ services:
   portainer:
     image: portainer/portainer-ce:latest
     container_name: portainer
-    platform: linux/arm64
+    platform: linux/amd64
     command: -H unix:///var/run/docker.sock
     ports:
       - "9000:9000"   # Portainer UI (HTTP)

@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-mkdir -p "$HOME/DockerConfs" "$HOME/DockerComps"
+mkdir -p "./DockerConfs" "./DockerComps"
 
 sudo apt update
 if command -v docker >/dev/null 2>&1; then
